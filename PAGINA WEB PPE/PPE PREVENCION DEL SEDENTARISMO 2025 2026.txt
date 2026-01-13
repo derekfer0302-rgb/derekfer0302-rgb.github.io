@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PPE: Prevención del Sedentarismo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1740&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .tradicional-bg {
+            background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url('https://images.unsplash.com/photo-1596464716127-f9a8625579c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-attachment: fixed;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        /* Animación suave para elementos */
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navegación -->
+    <nav class="bg-white shadow-md fixed w-full z-50">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-green-600 flex items-center gap-2">
+                <i class="fa-solid fa-heart-pulse"></i> PPE 2025-2026
+            </a>
+            
+            <!-- Menú Escritorio -->
+            <div class="hidden md:flex space-x-6">
+                <a href="#inicio" class="text-gray-600 hover:text-green-600 transition text-sm font-semibold">Inicio</a>
+                <a href="#conceptos" class="text-gray-600 hover:text-green-600 transition text-sm font-semibold">Actividad Física</a>
+                <a href="#problema" class="text-gray-600 hover:text-red-600 transition text-sm font-semibold">Sedentarismo</a>
+                <a href="#soluciones" class="text-gray-600 hover:text-blue-600 transition text-sm font-semibold">Prevención</a>
+                <a href="#juegos" class="text-gray-600 hover:text-yellow-600 transition text-sm font-semibold">Juegos Ec</a>
+                <a href="#equipo" class="text-gray-600 hover:text-green-600 transition text-sm font-bold">Nuestro Equipo</a>
+            </div>
+
+            <!-- Botón Móvil -->
+            <button id="mobile-menu-btn" class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+        
+        <!-- Menú Móvil (Oculto por defecto) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t p-4">
+            <a href="#inicio" class="block py-2 text-gray-600">Inicio</a>
+            <a href="#conceptos" class="block py-2 text-gray-600">Actividad Física</a>
+            <a href="#problema" class="block py-2 text-gray-600">Sedentarismo</a>
+            <a href="#soluciones" class="block py-2 text-gray-600">Prevención</a>
+            <a href="#juegos" class="block py-2 text-gray-600">Juegos Tradicionales</a>
+            <a href="#equipo" class="block py-2 text-gray-600 font-bold">Nuestro Equipo</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero-bg h-screen flex items-center justify-center text-center px-4">
+        <div class="text-white max-w-4xl fade-in">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">La Prevención del Sedentarismo</h1>
+            <p class="text-xl md:text-2xl mb-8">Movimiento es vida. Un proyecto educativo para fomentar la salud y el bienestar.</p>
+            <a href="#conceptos" class="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-8 rounded-full transition shadow-lg">
+                Aprender Más
+            </a>
+        </div>
+    </header>
+
+    <!-- Sección 1: Conceptos Básicos -->
+    <section id="conceptos" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">¿Qué es la Actividad Física?</h2>
+                <div class="w-20 h-1 bg-green-500 mx-auto rounded"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
+                    La OMS define la actividad física como cualquier movimiento corporal producido por los músculos esqueléticos que exija gasto de energía.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- Moderada -->
+                <div class="bg-blue-50 p-8 rounded-xl card-hover transition duration-300 border-l-4 border-blue-500">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-blue-100 p-3 rounded-full mr-4">
+                            <i class="fa-solid fa-person-walking text-blue-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Actividad Física Moderada</h3>
+                    </div>
+                    <p class="text-gray-700">Requiere un esfuerzo moderado, que acelera de forma perceptible el ritmo cardiaco.</p>
+                    <ul class="mt-4 list-disc list-inside text-gray-600">
+                        <li>Caminar a paso rápido</li>
+                        <li>Bailar</li>
+                        <li>Jardinería</li>
+                        <li>Tareas domésticas</li>
+                    </ul>
+                </div>
+
+                <!-- Intensa -->
+                <div class="bg-orange-50 p-8 rounded-xl card-hover transition duration-300 border-l-4 border-orange-500">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-orange-100 p-3 rounded-full mr-4">
+                            <i class="fa-solid fa-person-running text-orange-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Actividad Física Intensa</h3>
+                    </div>
+                    <p class="text-gray-700">Requiere una gran cantidad de esfuerzo y provoca una respiración rápida y un aumento sustancial de la frecuencia cardíaca.</p>
+                    <ul class="mt-4 list-disc list-inside text-gray-600">
+                        <li>Correr (Running)</li>
+                        <li>Natación rápida</li>
+                        <li>Deportes competitivos (Fútbol, Basket)</li>
+                        <li>Aeróbicos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 2: El Problema (Sedentarismo) -->
+    <section id="problema" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">El Peligro del Sedentarismo</h2>
+                <div class="w-20 h-1 bg-red-500 mx-auto rounded"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Insuficiencia -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <i class="fa-solid fa-battery-quarter text-4xl text-red-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Actividad Física Insuficiente</h3>
+                    <p class="text-gray-600">Es el cuarto factor de riesgo de mortalidad más importante en todo el mundo. Aumenta el riesgo de muerte entre un 20% y un 30%.</p>
+                </div>
+
+                <!-- Enfermedades -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <i class="fa-solid fa-heart-crack text-4xl text-red-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Enfermedades No Transmisibles</h3>
+                    <p class="text-gray-600">El sedentarismo está directamente ligado a enfermedades cardiovasculares, cáncer, diabetes tipo 2 y enfermedades respiratorias crónicas.</p>
+                </div>
+
+                <!-- Consecuencias -->
+                <div class="bg-white p-6 rounded-lg shadow-sm">
+                    <i class="fa-solid fa-weight-scale text-4xl text-red-500 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Consecuencias Directas</h3>
+                    <p class="text-gray-600">Aumento de peso (obesidad), pérdida de masa muscular, debilidad ósea, mala circulación sanguínea y problemas de sueño.</p>
+                </div>
+            </div>
+
+            <!-- Banner de Conciencia -->
+            <div class="mt-16 bg-white rounded-2xl p-8 shadow-lg flex flex-col md:flex-row items-center justify-between border-l-8 border-yellow-400">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-2xl font-bold text-gray-800">¡Tomemos Conciencia!</h3>
+                    <p class="text-gray-600 mt-2">El cuerpo humano está diseñado para moverse. Estar sentado más de 6 horas al día afecta gravemente tu salud a largo plazo.</p>
+                </div>
+                <div class="bg-yellow-100 p-4 rounded-full">
+                    <i class="fa-solid fa-lightbulb text-4xl text-yellow-500"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 3: Soluciones y Prevención -->
+    <section id="soluciones" class="py-20 bg-green-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">¿Cómo Prevenir el Sedentarismo?</h2>
+                <div class="w-20 h-1 bg-green-600 mx-auto rounded"></div>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-12 items-center">
+                <!-- Imagen ilustrativa -->
+                <div class="lg:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1740&q=80" alt="Deportes" class="rounded-lg shadow-xl">
+                </div>
+                
+                <!-- Contenido -->
+                <div class="lg:w-1/2 space-y-6">
+                    <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-green-400">
+                        <h3 class="text-xl font-bold mb-2"><i class="fa-solid fa-users text-green-600 mr-2"></i> Juegos Cooperativos</h3>
+                        <p class="text-gray-600">Actividades donde la meta es compartida. No se trata de ganar al otro, sino de superar un desafío juntos. Fomentan la solidaridad y la empatía.</p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-blue-400">
+                        <h3 class="text-xl font-bold mb-2"><i class="fa-solid fa-basketball text-blue-600 mr-2"></i> Actividades Deportivas</h3>
+                        <p class="text-gray-600">Involucrarse en deportes organizados o recreativos. La clave es encontrar algo que disfrutes: fútbol, baile, yoga, ciclismo o simplemente caminar.</p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-purple-400">
+                        <h3 class="text-xl font-bold mb-2"><i class="fa-solid fa-check-double text-purple-600 mr-2"></i> Tips Rápidos</h3>
+                        <ul class="list-disc list-inside text-gray-600 mt-2">
+                            <li>Usa las escaleras en lugar del ascensor.</li>
+                            <li>Realiza pausas activas al estudiar.</li>
+                            <li>Camina mientras hablas por teléfono.</li>
+                            <li>Limita el tiempo de pantalla.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUEVA SECCIÓN: Juegos Tradicionales Ecuatorianos -->
+    <section id="juegos" class="py-20 tradicional-bg">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-yellow-600 font-bold tracking-wider uppercase bg-yellow-100 px-3 py-1 rounded-full">Cultura y Salud</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mt-4 mb-4">Juegos Tradicionales Ecuatorianos</h2>
+                <div class="w-20 h-1 bg-yellow-500 mx-auto rounded"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
+                    Rescatar nuestras tradiciones es una excelente manera de mantenerse activo. Estos juegos requieren movimiento físico, coordinación y trabajo en equipo.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Juego 1: Ensacados -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg card-hover">
+                    <img src="ENSACADOS.jpg">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Los Ensacados</h3>
+                        <p class="text-gray-600 text-sm mb-4">Un juego clásico de fiestas populares. Requiere saltar con fuerza y mantener el equilibrio dentro de un costal.</p>
+                        <span class="inline-block bg-green-100 text-green-800 text-xs px-2 py-1 rounded font-semibold">Actividad Intensa</span>
+                    </div>
+                </div>
+
+                <!-- Juego 2: Rayuela -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg card-hover">
+                    <img src="RAYUELA.jpg">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">La Rayuela</h3>
+                        <p class="text-gray-600 text-sm mb-4">Desarrolla el equilibrio y la coordinación ojo-pie. Perfecto para jugar en cualquier patio o espacio abierto.</p>
+                        <span class="inline-block bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded font-semibold">Equilibrio</span>
+                    </div>
+                </div>
+
+                <!-- Juego 3: Saltar la Soga -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg card-hover">
+                    <img src="CUERDA.jpg">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Saltar la Soga</h3>
+                        <p class="text-gray-600 text-sm mb-4">Uno de los ejercicios cardiovasculares más completos. Se puede practicar solo o en grupo cantando canciones tradicionales.</p>
+                        <span class="inline-block bg-red-100 text-red-800 text-xs px-2 py-1 rounded font-semibold">Cardio Puro</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUEVA SECCIÓN: Video Educativo -->
+    <section class="py-16 bg-gray-900 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-8">Multimedia: Aprendiendo en Acción</h2>
+            
+            <div class="max-w-4xl mx-auto bg-black rounded-lg overflow-hidden shadow-2xl border-4 border-gray-700">
+                <!-- Contenedor Responsive para Video (Aspect Ratio 16:9) -->
+                <div class="relative pb-[56.25%] h-0">
+                    <!-- INSTRUCCIONES: Reemplaza el enlace en 'src' por el link de tu video de YouTube -->
+                    <!-- Ejemplo: https://www.youtube.com/embed/TU_ID_VIDEO -->
+                    <video
+                        class="absolute top-0 left-0 w-full h-full" 
+                        src="VIDEO.mp4" controls 
+                        title="Video Educativo Sedentarismo"
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </video>
+                </div>
+            </div>
+            <p class="mt-6 text-gray-400 italic">Mira este video para entender mejor cómo el movimiento cambia tu vida.</p>
+        </div>
+    </section>
+
+    <!-- Sección 4: INTEGRANTES DEL GRUPO -->
+    <section id="equipo" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-green-600 font-bold tracking-wider uppercase">"NOMBRE DEL GRUPO: CÓDIGO 5"</span>
+                <h2 class="text-4xl font-bold text-gray-800 mt-2 mb-4">Integrantes del Proyecto</h2>
+                <div class="w-24 h-1 bg-green-500 mx-auto rounded"></div>
+                <p class="mt-4 text-gray-500">Estudiantes comprometidos con la salud y el bienestar.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Integrante 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden text-center group card-hover border border-gray-100">
+                    <div class="h-48 overflow-hidden bg-gray-200 relative">
+                        <img src="DEREKLUNA.png">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-1">DEREK LUNA</h3>
+                        <p class="text-green-600 text-sm mb-3">2DO BGU "B"</p>
+                        <p class="text-gray-500 text-xs italic">"El movimiento es salud."</p>
+                    </div>
+                </div>
+
+                <!-- Integrante 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden text-center group card-hover border border-gray-100">
+                    <div class="h-48 overflow-hidden bg-gray-200 relative">
+                        <img src="https://ui-avatars.com/api/?name=Nagib+Jurado&background=10B981&color=fff&size=256" alt="Integrante 2" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-1">NAGIB JURADO</h3>
+                        <p class="text-green-600 text-sm mb-3">2DO BGU "B"</p>
+                         <p class="text-gray-500 text-xs italic">"Menos silla, más vida."</p>
+                    </div>
+                </div>
+
+                <!-- Integrante 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden text-center group card-hover border border-gray-100">
+                    <div class="h-48 overflow-hidden bg-gray-200 relative">
+                        <img src="https://ui-avatars.com/api/?name=Angel+Izurieta&background=F59E0B&color=fff&size=256" alt="Integrante 3" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-1">ANGEL IZURIETA</h3>
+                        <p class="text-green-600 text-sm mb-3">2DO BGU "B"</p>
+                         <p class="text-gray-500 text-xs italic">"Actívate hoy."</p>
+                    </div>
+                </div>
+                
+                <!-- Integrante 5 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden text-center group card-hover border border-gray-100">
+                    <div class="h-48 overflow-hidden bg-gray-200 relative">
+                        <img src="https://ui-avatars.com/api/?name=Arturo+Vera&background=EC4899&color=fff&size=256" alt="Integrante 5" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-1">ARTURO VERA</h3>
+                        <p class="text-green-600 text-sm mb-3">2DO BGU "A"</p>
+                         <p class="text-gray-500 text-xs italic">"Vida activa, vida feliz."</p>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-2xl font-bold mb-4">PPE: La Prevención del Sedentarismo</h3>
+            <p class="mb-4 text-gray-400">Proyecto de Participación Estudiantil - 2DO BGU</p>
+            <div class="flex justify-center space-x-4 mb-6">
+                <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-green-600 transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-blue-600 transition"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+            <p class="text-sm text-gray-500">&copy; 2024 - "CÓDIGO 7"</p>
+        </div>
+    </footer>
+
+    <script>
+        // Script para el menú móvil
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Script para cerrar el menú móvil al hacer click en un enlace
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
